@@ -6,6 +6,9 @@ My production code lives in private company repositories. What you find here are
 
 ### Projects
 
+**[platform-case-study](https://github.com/cicerao/platform-case-study)**
+Six years running one data platform for an industrial group: 50+ source systems, 300+ daily users in 20 departments. No code. How it grew, six decisions with what each one cost, and the four I would make differently today.
+
 **[field-analytics-assistant](https://github.com/cicerao/field-analytics-assistant)**
 An AI analytics product in small scale. Governed metrics with one written definition each, an MCP server that puts them in front of Claude, access by role, data contracts that stop a bad file at the door, and an evaluation set that has to pass before anything ships. It covers field production, dealer sales, and machine telemetry in the shape of the John Deere Operations Center API. Python, DuckDB, PySpark, Streamlit, GitHub Actions.
 
