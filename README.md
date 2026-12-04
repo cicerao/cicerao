@@ -9,6 +9,9 @@ My production code lives in private company repositories. What you find here are
 **[platform-case-study](https://github.com/cicerao/platform-case-study)**
 Six years running one data platform for an industrial group: 50+ source systems, 300+ daily users in 20 departments. No code. How it grew, six decisions with what each one cost, and the four I would make differently today.
 
+**[unity-catalog-field-guide](https://github.com/cicerao/unity-catalog-field-guide)**
+Unity Catalog, GenAI, and Databricks Apps from the seat of the person who runs the platform. What to do, what to avoid, and why, in six short chapters with SQL for three domains: HR, finance, and field operations. It says which parts I ran in production and which I know from the documentation.
+
 **[field-analytics-assistant](https://github.com/cicerao/field-analytics-assistant)**
 An AI analytics product in small scale. Governed metrics with one written definition each, an MCP server that puts them in front of Claude, access by role, data contracts that stop a bad file at the door, and an evaluation set that has to pass before anything ships. It covers field production, dealer sales, and machine telemetry in the shape of the John Deere Operations Center API. Python, DuckDB, PySpark, Streamlit, GitHub Actions.
 
