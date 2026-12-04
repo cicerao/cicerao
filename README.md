@@ -12,6 +12,12 @@ Six years running one data platform for an industrial group: 50+ source systems,
 **[field-analytics-assistant](https://github.com/cicerao/field-analytics-assistant)**
 An AI analytics product in small scale. Governed metrics with one written definition each, an MCP server that puts them in front of Claude, access by role, data contracts that stop a bad file at the door, and an evaluation set that has to pass before anything ships. It covers field production, dealer sales, and machine telemetry in the shape of the John Deere Operations Center API. Python, DuckDB, PySpark, Streamlit, GitHub Actions.
 
+**[migration-parity](https://github.com/cicerao/migration-parity)**
+Moving tables from one database to another and proving the numbers match before anyone is asked to trust the new place. A manifest that says what "the same" means, a reconciliation that names the row and the column, six planted defects that it has to catch, and the cutover and rollback plan. Python, SQLite, DuckDB.
+
+**[dbt-otif](https://github.com/cicerao/dbt-otif)**
+One metric, on time in full, from raw orders and invoices to a governed definition. A written rule with an owner, model contracts, unit tests for the rule, a second calculation that has to agree, and a semantic model that any tool can ask by name. dbt, MetricFlow, DuckDB.
+
 **[hr-policy-rag](https://github.com/cicerao/hr-policy-rag)**
 Retrieval over HR policy documents. Access by role is applied before anything is ranked, a question the documents do not cover gets no answer, and a golden set of 35 questions measures retrieval before any model writes a sentence. Python, BM25, embeddings, pgvector design.
 
