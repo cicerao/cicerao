@@ -1,0 +1,20 @@
+## Cicero Meschke
+
+I build data platforms and the AI that sits on top of them. Most of my work has been with manufacturing and forestry operations, on Snowflake, Databricks, and Microsoft Fabric, and lately with Claude reading governed data through MCP.
+
+My production code lives in private company repositories. What you find here are working samples on synthetic data, built the way I work every day: the definition is written first, the tests gate every change, and I read every line before it is committed.
+
+### Projects
+
+**[field-analytics-assistant](https://github.com/cicerao/field-analytics-assistant)**
+An AI analytics product in small scale. Governed metrics with one written definition each, an MCP server that puts them in front of Claude, access by role, data contracts that stop a bad file at the door, and an evaluation set that has to pass before anything ships. It covers field production, dealer sales, and machine telemetry in the shape of the John Deere Operations Center API. Python, DuckDB, PySpark, Streamlit, GitHub Actions.
+
+**[hr-policy-rag](https://github.com/cicerao/hr-policy-rag)**
+Retrieval over HR policy documents. Access by role is applied before anything is ranked, a question the documents do not cover gets no answer, and a golden set of 35 questions measures retrieval before any model writes a sentence. Python, BM25, embeddings, pgvector design.
+
+**[mlflow-champion-challenger](https://github.com/cicerao/mlflow-champion-challenger)**
+Model promotion for predictive maintenance. Every candidate is tracked in MLflow, a written rule decides whether it replaces the current model, and the scoring job follows a registry alias, so promoting or rolling back needs no deploy. Python, XGBoost, MLflow.
+
+### How to reach me
+
+Orlando, FL. [linkedin.com/in/cicerovm](https://www.linkedin.com/in/cicerovm) or cicerao@gmail.com.
