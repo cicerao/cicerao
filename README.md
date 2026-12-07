@@ -12,6 +12,9 @@ Six years running one data platform for an industrial group: 50+ source systems,
 **[unity-catalog-field-guide](https://github.com/cicerao/unity-catalog-field-guide)**
 Unity Catalog, GenAI, and Databricks Apps from the seat of the person who runs the platform. What to do, what to avoid, and why, in six short chapters with SQL for three domains: HR, finance, and field operations. It says which parts I ran in production and which I know from the documentation.
 
+**[snowflake-ai-field-guide](https://github.com/cicerao/snowflake-ai-field-guide)**
+AI on governed data in Snowflake, in seven short chapters: access before AI, the definition as a semantic view, whose rights Cortex Analyst, Search, and Agents use, evaluation, cost, and what makes people keep using an assistant. Each script says what ran in production and what comes from the documentation.
+
 **[field-analytics-assistant](https://github.com/cicerao/field-analytics-assistant)**
 An AI analytics product in small scale. Governed metrics with one written definition each, an MCP server that puts them in front of Claude, access by role, data contracts that stop a bad file at the door, and an evaluation set that has to pass before anything ships. It covers field production, dealer sales, and machine telemetry in the shape of the John Deere Operations Center API. Python, DuckDB, PySpark, Streamlit, GitHub Actions.
 
