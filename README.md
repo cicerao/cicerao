@@ -6,6 +6,9 @@ My production code lives in private company repositories. What you find here are
 
 ### Projects
 
+**[executive-insights](https://github.com/cicerao/executive-insights)** · [live dashboards](https://cicerao.github.io/executive-insights/)
+Dashboards that explain themselves, the way I build them for leadership every day. Each sentence next to a number is built from computed facts and checked, numbers shared across dashboards must agree before anything is published, and a drivers page shows how harvest and cost per ton track machine availability, with a backtest and a what if. Python, plain JavaScript with D3, GitHub Pages.
+
 **[platform-case-study](https://github.com/cicerao/platform-case-study)**
 Six years running one data platform for an industrial group: 50+ source systems, 300+ daily users in 20 departments. No code. How it grew, six decisions with what each one cost, and the four I would make differently today.
 
